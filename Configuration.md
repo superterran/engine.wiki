@@ -1,5 +1,3 @@
-# Configuration
-
 While it's not perfect, this tries to give you good flexibility over your environment and how it's configured.
 
 ## compose generation
