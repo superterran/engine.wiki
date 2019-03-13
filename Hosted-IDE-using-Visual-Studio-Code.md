@@ -1,5 +1,3 @@
-# Visual Studio Code
-
 Adds a container that runs vscode-server and exposes it to make this more suitable for the remote development workflow, or so you can use vscode with like Crostini (ChromeOS) without the horrible UI performance.
 
 ## Usage
