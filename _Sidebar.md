@@ -1,16 +1,16 @@
-### Installation Guide
+## Installation Guide
 * [Fedora](https://github.com/superterran/engine/wiki/Usage-Guide:-Fedora)
 * [Chrome OS](https://github.com/superterran/engine/wiki/Usage-Guide:-Crostini-ChromeOS)
 * [Windows 10](https://github.com/superterran/engine/wiki/Usage-Guide:-Windows-10) 
 * MacOS
 
-### Usage Guide
+## Usage Guide
 * [Visual Studio Code](https://github.com/superterran/engine/wiki/Bundled-IDE-vscode)
 * [Xdebug and Profiling](https://github.com/superterran/engine/wiki/Xdebug-and-Profiling)
 
-### Types
+## Types
 * [Magento 1](https://github.com/superterran/engine/wiki/Running-Magento-1)
 * [Magento 2](https://github.com/superterran/engine/wiki/Running-Magento-2)
 
-### Maintainers
+## Maintainers
 * [Testing](https://github.com/superterran/engine/wiki/Tests)
