@@ -6,6 +6,7 @@
 
 ## Usage Guide
 * [Configuration](https://github.com/superterran/engine/wiki/Configuration)
+* [Maintaining Sites](https://github.com/superterran/engine/wiki/Maintaining-Sites)
 * [Databases](https://github.com/superterran/engine/wiki/Databases)
 * [Managing PHP Versions](https://github.com/superterran/engine/wiki/Managing-PHP-Versions)
 * [Visual Studio Code](https://github.com/superterran/engine/wiki/Bundled-IDE-vscode)
