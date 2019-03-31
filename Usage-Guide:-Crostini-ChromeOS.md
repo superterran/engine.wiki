@@ -7,12 +7,15 @@ Engine comes bundled with Visual Studio Code running as a docker container, whic
 ## Installation
 
 1. Install Crostini
-2. Install Git and Docker
+2. Install Git
 
 ```
-$ sudo apt-get install docker-compose git
+$ sudo apt-get install git
 ```
-3. Setup Engine
+3. Install Docker
+https://docs.docker.com/install/linux/docker-ce/debian/
+
+4. Setup Engine
 ```
 $ git clone git@github.com:superterran/engine.git ~/engine
 $ cd ~/engine
