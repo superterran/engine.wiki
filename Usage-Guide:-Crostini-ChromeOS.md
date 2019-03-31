@@ -6,6 +6,6 @@ Engine comes bundled with Visual Studio Code running as a docker container, whic
 
 ## Installation
 
-x. Install Crostini
-x. Install Docker
-x. Follow normal installation instructions
+x) Install Crostini
+x) Install Docker
+x) Follow normal installation instructions
