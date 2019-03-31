@@ -6,6 +6,7 @@
 
 ## Usage Guide
 * [Configuration](https://github.com/superterran/engine/wiki/Configuration)
+* [Managing PHP Versions](https://github.com/superterran/engine/wiki/Managing-PHP-Versions)
 * [Visual Studio Code](https://github.com/superterran/engine/wiki/Bundled-IDE-vscode)
 * [Xdebug and Profiling](https://github.com/superterran/engine/wiki/Xdebug-and-Profiling)
 
