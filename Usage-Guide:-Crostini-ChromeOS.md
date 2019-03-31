@@ -15,7 +15,12 @@ $ sudo apt-get install git
 3. Install Docker
 https://docs.docker.com/install/linux/docker-ce/debian/
 
-4. Setup Engine
+x. Install Docker Compose
+https://docs.docker.com/compose/install/ which boils down to
+
+Note: we need a recent version of docker-compose, the one installed by apt-get only supports version 2 compose filews while we use version 3. 
+
+x. Setup Engine
 ```
 $ git clone git@github.com:superterran/engine.git ~/engine
 $ cd ~/engine
