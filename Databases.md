@@ -1,3 +1,5 @@
+Engine can also manage a MySQL instance, by default it stores the mysql data dir to ./var/mysql, but you can point this anywhere, at present you are required to set a data dir. 
+
 ## Enabling the MySQL Service
 
 in .env, set `DB_ENABLE=1` and restart engine. 
