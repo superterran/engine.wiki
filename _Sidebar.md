@@ -5,6 +5,7 @@
 * MacOS
 
 ## Usage Guide
+* [Configuration](https://github.com/superterran/engine/wiki/Configuration)
 * [Visual Studio Code](https://github.com/superterran/engine/wiki/Bundled-IDE-vscode)
 * [Xdebug and Profiling](https://github.com/superterran/engine/wiki/Xdebug-and-Profiling)
 
