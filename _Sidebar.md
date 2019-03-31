@@ -9,6 +9,7 @@
 * [Managing PHP Versions](https://github.com/superterran/engine/wiki/Managing-PHP-Versions)
 * [Visual Studio Code](https://github.com/superterran/engine/wiki/Bundled-IDE-vscode)
 * [Xdebug and Profiling](https://github.com/superterran/engine/wiki/Xdebug-and-Profiling)
+* [dnsmasq](https://github.com/superterran/engine/wiki/dnsmasq)
 
 ## Types
 * [Magento 1](https://github.com/superterran/engine/wiki/Running-Magento-1)
