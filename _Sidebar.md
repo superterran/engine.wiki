@@ -12,6 +12,7 @@
 * [Visual Studio Code](https://github.com/superterran/engine/wiki/Bundled-IDE-vscode)
 * [Xdebug and Profiling](https://github.com/superterran/engine/wiki/Xdebug-and-Profiling)
 * [dnsmasq](https://github.com/superterran/engine/wiki/dnsmasq)
+* [Mailhog SMTP Server](https://github.com/superterran/engine/wiki/Mailhog-SMTP-Server)
 
 ## Types
 * [Magento 1](https://github.com/superterran/engine/wiki/Running-Magento-1)
