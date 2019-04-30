@@ -44,3 +44,8 @@ https://kcachegrind.github.io/html/Home.html
     ]
 }
 ```
+
+
+## Usage Issues
+
+Sometimes permissions get weird and xdebug can't read a file, generally stopping, `chmod -R 777 <dir>`, and listening again will sort the problem out. Will fix in a later release. 
