@@ -7,5 +7,7 @@
 4. run `make bin-install` to path the executable
 5. create and inspect the .env file from .env.sample, the defaults should work fine
 6. run `engine up` and watch the magic happen
-7. set a hosts file entry, or run `make dnsmasq-install` to access the default site, site.test
+7. (experimental) set a hosts file entry, or run `make dnsmasq-install` to access the default site, site.test
+7. configure your host file, for example `127.0.0.1    site.test m2.site.test`
 
+Give it a whirl in a browser!
